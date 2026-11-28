@@ -5,6 +5,7 @@ import { CheckCircle2 } from "lucide-react";
 export const metadata = {
   title: "Business & Institutional Loans | The Finance Suite",
   description: "Business loans, working capital, agriculture, and institutional funding for growing enterprises.",
+  alternates: { canonical: "https://thefinancesuite.com/service/business-institutional-loans" },
 };
 
 export default function BusinessInstitutionalLoansPage() {
@@ -24,6 +25,14 @@ export default function BusinessInstitutionalLoansPage() {
     {
       title: "Agriculture Loan",
       desc: "Loans designed for farming and allied agricultural needs.",
+    },
+    {
+      title: "Working Capital / Term Loan / CGTMSE-Covered Loan",
+      desc: "Fund-based and non-fund-based working capital, term loans, and credit-guarantee-backed loans for MSMEs.",
+    },
+    {
+      title: "Other Loan Requirements",
+      desc: "Have a lending need not listed here? We structure custom solutions for a wide range of borrowing requirements.",
     },
   ];
 

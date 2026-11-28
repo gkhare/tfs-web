@@ -6,6 +6,7 @@ import { CheckCircle2 } from "lucide-react";
 export const metadata = {
   title: "Investment Solutions | The Finance Suite",
   description: "Demat accounts, equity, mutual funds, ETFs, fixed income, NCDs, corporate FDs, and PMS.",
+  alternates: { canonical: "https://thefinancesuite.com/service/investment-solutions" },
 };
 
 export default function InvestmentSolutionsPage() {

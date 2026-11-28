@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Phone, ChevronDown, Menu, X } from "lucide-react";
+import ConsultationButton from "@/components/ConsultationButton";
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -11,12 +12,12 @@ export default function Navbar() {
   const [calculatorsOpen, setCalculatorsOpen] = useState(false);
 
   const services = [
-    { name: "Overview", href: "/services" },
-    { name: "Investment Solutions", href: "/services/investment-solutions" },
-    { name: "Insurance Solutions", href: "/services/insurance-solutions" },
-    { name: "Personal & Retail Loans", href: "/services/personal-retail-loans" },
-    { name: "Business & Institutional Loans", href: "/services/business-institutional-loans" },
-    { name: "Banking Solutions", href: "/services/banking-solutions" },
+    { name: "Overview", href: "/service" },
+    { name: "Investment Solutions", href: "/service/investment-solutions" },
+    { name: "Insurance Solutions", href: "/service/insurance-solutions" },
+    { name: "Personal & Retail Loans", href: "/service/personal-retail-loans" },
+    { name: "Business & Institutional Loans", href: "/service/business-institutional-loans" },
+    { name: "Banking Solutions", href: "/service/banking-solutions" },
   ];
 
   return (
@@ -47,7 +48,7 @@ export default function Navbar() {
             onMouseLeave={() => setServicesOpen(false)}
           >
             <Link
-              href="/services"
+              href="/service"
               className="flex items-center gap-1 hover:text-[#2d487d] transition-colors"
             >
               <span>Services</span>
@@ -122,12 +123,11 @@ export default function Navbar() {
             <span>935 410 5561</span>
           </a>
 
-          <Link
-            href="/contact-us"
+          <ConsultationButton
             className="bg-[#2d487d] hover:bg-[#0b1f44] text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition-all shadow-sm"
           >
             Book a Free Consultation
-          </Link>
+          </ConsultationButton>
         </div>
 
         {/* Mobile Hamburger Button */}
@@ -211,13 +211,11 @@ export default function Navbar() {
               <Phone className="w-4 h-4 text-[#2d487d]" />
               <span>935 410 5561</span>
             </a>
-            <Link
-              href="/contact-us"
-              onClick={() => setMobileMenuOpen(false)}
+            <ConsultationButton
               className="block w-full text-center bg-[#2d487d] text-white py-3 rounded-xl font-semibold text-sm"
             >
               Book a Free Consultation
-            </Link>
+            </ConsultationButton>
           </div>
         </div>
       )}

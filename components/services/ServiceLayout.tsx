@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import InquiryForm from "@/components/forms/InquiryForm";
+import ConsultationButton from "@/components/ConsultationButton";
 
 interface ServiceLayoutProps {
   title: string;
@@ -16,11 +17,11 @@ export default function ServiceLayout({
   children,
 }: ServiceLayoutProps) {
   const allServices = [
-    { name: "Investment Solutions", href: "/services/investment-solutions" },
-    { name: "Insurance Solutions", href: "/services/insurance-solutions" },
-    { name: "Personal & Retail Loans", href: "/services/personal-retail-loans" },
-    { name: "Business & Institutional Loans", href: "/services/business-institutional-loans" },
-    { name: "Banking Solutions", href: "/services/banking-solutions" },
+    { name: "Investment Solutions", href: "/service/investment-solutions" },
+    { name: "Insurance Solutions", href: "/service/insurance-solutions" },
+    { name: "Personal & Retail Loans", href: "/service/personal-retail-loans" },
+    { name: "Business & Institutional Loans", href: "/service/business-institutional-loans" },
+    { name: "Banking Solutions", href: "/service/banking-solutions" },
   ];
 
   return (
@@ -31,7 +32,7 @@ export default function ServiceLayout({
           <nav className="text-xs text-gray-400 mb-2 flex items-center gap-2">
             <Link href="/" className="hover:text-[#2d487d]">Home</Link>
             <span>/</span>
-            <Link href="/services" className="hover:text-[#2d487d]">Services</Link>
+            <Link href="/service" className="hover:text-[#2d487d]">Services</Link>
             <span>/</span>
             <span className="text-gray-700 font-medium">{title}</span>
           </nav>
@@ -89,6 +90,10 @@ export default function ServiceLayout({
                 ))}
               </div>
             </div>
+
+            <ConsultationButton className="w-full rounded-xl bg-[#2d487d] px-6 py-3 text-sm font-semibold text-white hover:bg-[#0b1f44]">
+              Book a Free Consultation
+            </ConsultationButton>
 
             {/* Quick Enquiry Form Box */}
             <InquiryForm defaultService={title} />

@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Award, CheckCircle2, ArrowRight, ShieldCheck, Mail, Phone } from "lucide-react";
+import ConsultationButton from "@/components/ConsultationButton";
 
 export const metadata = {
   title: "Meet The Founder — Prabhakar Khare | The Finance Suite",
@@ -60,6 +61,14 @@ export default function AboutUsPage() {
                   <p className="text-[11px] text-gray-500">
                     MA (Econ) | CAIIB | Ex-Senior Banker
                   </p>
+                  <a
+                    href="https://www.linkedin.com/in/prabhakarkhare/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block text-sm font-semibold text-[#2d487d] hover:underline"
+                  >
+                    Connect on LinkedIn
+                  </a>
                 </div>
               </div>
             </div>
@@ -150,12 +159,11 @@ export default function AboutUsPage() {
             Schedule a confidential consultation with Prabhakar Khare.
           </p>
           <div className="pt-2 flex flex-wrap justify-center gap-4">
-            <Link
-              href="/contact-us"
+            <ConsultationButton
               className="bg-[#c9a24a] hover:bg-[#b89139] text-[#0b1f44] font-bold px-6 py-3 rounded-xl text-sm"
             >
               Book a Free Consultation
-            </Link>
+            </ConsultationButton>
             <a
               href="tel:9354105561"
               className="bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3 rounded-xl text-sm border border-white/20 flex items-center gap-2"

@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import ConsultationButton from "@/components/ConsultationButton";
 import {
   WalletCards,
   Building2,
@@ -12,6 +13,7 @@ import {
 export const metadata = {
   title: "Financial & Lending Services | The Finance Suite",
   description: "Full-service investment, insurance, and lending solutions to drive your financial success.",
+  alternates: { canonical: "https://thefinancesuite.com/service" },
 };
 
 export default function ServicesOverviewPage() {
@@ -60,6 +62,8 @@ export default function ServicesOverviewPage() {
         "Overdraft / GST Overdraft (GST OD)",
         "Hospital Start-up & Expansion Funding",
         "Agriculture Loan",
+        "Working Capital / Term Loan / CGTMSE-Covered Loan",
+        "Other Loan Requirements",
       ],
     },
     {
@@ -123,7 +127,7 @@ export default function ServicesOverviewPage() {
 
                 <div className="pt-6 border-t border-gray-50 mt-4">
                   <Link
-                    href={`/services/${item.slug}`}
+                    href={`/service/${item.slug}`}
                     className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#2d487d] hover:text-[#0b1f44] transition-colors"
                   >
                     <span>Explore Service</span>
@@ -133,6 +137,11 @@ export default function ServicesOverviewPage() {
               </div>
             );
           })}
+        </div>
+        <div className="text-center">
+          <ConsultationButton className="rounded-xl bg-[#2d487d] px-6 py-3 text-sm font-semibold text-white hover:bg-[#0b1f44]">
+            Book a Free Consultation
+          </ConsultationButton>
         </div>
       </div>
     </div>

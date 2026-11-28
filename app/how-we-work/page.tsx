@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Phone } from "lucide-react";
+import ConsultationButton from "@/components/ConsultationButton";
 
 export const metadata = {
   title: "How We Work | The Finance Suite",
@@ -91,12 +92,11 @@ export default function HowWeWorkPage() {
             Speak directly with Prabhakar Khare about your financial or lending requirements.
           </p>
           <div className="pt-2 flex flex-wrap justify-center gap-4">
-            <Link
-              href="/contact-us"
+            <ConsultationButton
               className="bg-[#c9a24a] hover:bg-[#b89139] text-[#0b1f44] font-bold px-6 py-3 rounded-xl text-sm"
             >
               Book Free Consultation
-            </Link>
+            </ConsultationButton>
             <a
               href="tel:9354105561"
               className="bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3 rounded-xl text-sm border border-white/20 flex items-center gap-2"

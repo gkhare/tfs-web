@@ -3,30 +3,23 @@ import ServiceLayout from "@/components/services/ServiceLayout";
 import { CheckCircle2 } from "lucide-react";
 
 export const metadata = {
-  title: "Insurance Solutions | The Finance Suite",
-  description: "Life, health, and general insurance to protect what matters most.",
+  title: "Banking Solutions | The Finance Suite",
+  description: "Account options for your personal, business, or NRI banking needs.",
+  alternates: { canonical: "https://thefinancesuite.com/service/banking-solutions" },
 };
 
-export default function InsuranceSolutionsPage() {
+export default function BankingSolutionsPage() {
   const points = [
     {
-      title: "Life Insurance",
-      desc: "Secure your family’s financial future against life’s uncertainties.",
-    },
-    {
-      title: "Health Insurance",
-      desc: "Comprehensive coverage for medical expenses, for you and your family.",
-    },
-    {
-      title: "General Insurance",
-      desc: "Protection for your vehicle, home, and other valuable assets.",
+      title: "Bank Account Opening",
+      desc: "Savings (SB), Current (CA), Fixed Deposit, NRE, NRO, and FCNR accounts.",
     },
   ];
 
   return (
     <ServiceLayout
-      title="Insurance Solutions"
-      subtitle="Insurance options to protect what matters most."
+      title="Banking Solutions"
+      subtitle="Account options for your personal, business, or NRI banking needs."
     >
       <div className="space-y-4">
         {points.map((p, idx) => (
