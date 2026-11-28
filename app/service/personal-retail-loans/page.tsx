@@ -6,6 +6,7 @@ import { CheckCircle2 } from "lucide-react";
 export const metadata = {
   title: "Personal & Retail Loans | The Finance Suite",
   description: "Home loans, vehicle loans, and education funding — structured for faster approval.",
+  alternates: { canonical: "https://thefinancesuite.com/service/personal-retail-loans" },
 };
 
 export default function PersonalRetailLoansPage() {

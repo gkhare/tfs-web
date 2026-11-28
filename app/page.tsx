@@ -21,6 +21,7 @@ import {
 import EmiCalculator from "@/components/calculators/EmiCalculator";
 import SipCalculator from "@/components/calculators/SipCalculator";
 import InquiryForm from "@/components/forms/InquiryForm";
+import ConsultationButton from "@/components/ConsultationButton";
 
 export default function HomePage() {
   const trustCards = [
@@ -50,31 +51,31 @@ export default function HomePage() {
     {
       title: "Investment Solutions",
       desc: "Demat accounts, equity, mutual funds, ETFs, fixed income, NCDs, corporate FDs, and PMS — build a portfolio suited to your goals.",
-      href: "/services/investment-solutions",
+      href: "/service/investment-solutions",
       icon: TrendingUp,
     },
     {
       title: "Insurance Solutions",
       desc: "Life, health, and general insurance to protect what matters most.",
-      href: "/services/insurance-solutions",
+      href: "/service/insurance-solutions",
       icon: ShieldCheck,
     },
     {
       title: "Personal & Retail Loans",
       desc: "Home loans, vehicle loans, and education funding — structured for faster approval.",
-      href: "/services/personal-retail-loans",
+      href: "/service/personal-retail-loans",
       icon: WalletCards,
     },
     {
       title: "Business & Institutional Loans",
       desc: "Business loans, working capital, agriculture, and institutional funding for growing enterprises.",
-      href: "/services/business-institutional-loans",
+      href: "/service/business-institutional-loans",
       icon: Building2,
     },
     {
       title: "Banking Solutions",
       desc: "Assistance opening savings, current, fixed deposit, NRE, NRO, and FCNR accounts.",
-      href: "/services/banking-solutions",
+      href: "/service/banking-solutions",
       icon: Landmark,
     },
   ];
@@ -147,13 +148,12 @@ export default function HomePage() {
 
               {/* CTA Button */}
               <div className="pt-2">
-                <Link
-                  href="/contact-us"
+                <ConsultationButton
                   className="inline-flex items-center justify-center bg-[#c9a24a] hover:bg-[#b89139] text-[#0b1f44] font-bold px-8 py-3.5 rounded-xl transition-all shadow-lg text-base group"
                 >
                   <span>Get Started</span>
                   <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
-                </Link>
+                </ConsultationButton>
               </div>
             </div>
 
@@ -183,11 +183,20 @@ export default function HomePage() {
                 {/* Founder quick profile links */}
                 <div className="flex items-center justify-center gap-4 text-xs font-medium text-gray-600 pt-1 border-t border-gray-100 w-full">
                   <a
-                    href="mailto:info@thefinancesuite.com"
+                    href="mailto:prabhakarkhare@thefinancesuite.com"
                     className="flex items-center gap-1 hover:text-[#2d487d] transition-colors"
                   >
                     <Mail className="w-3.5 h-3.5 text-[#2d487d]" />
                     <span>Email</span>
+                  </a>
+                  <span>•</span>
+                  <a
+                    href="https://www.linkedin.com/in/prabhakarkhare/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#2d487d] transition-colors"
+                  >
+                    LinkedIn
                   </a>
                   <span>•</span>
                   <Link
@@ -296,12 +305,11 @@ export default function HomePage() {
               </div>
 
               <div className="pt-6">
-                <Link
-                  href="/contact-us"
+                <ConsultationButton
                   className="inline-flex items-center justify-center w-full bg-[#c9a24a] hover:bg-[#b89139] text-[#0b1f44] text-xs font-bold uppercase tracking-wider px-5 py-3 rounded-xl transition-colors shadow"
                 >
                   <span>Book Free Consultation</span>
-                </Link>
+                </ConsultationButton>
               </div>
             </div>
           </div>

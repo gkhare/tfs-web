@@ -31,8 +31,8 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-[#c9a24a] flex-shrink-0" />
-                <a href="mailto:info@thefinancesuite.com" className="hover:text-white font-medium transition-colors">
-                  info@thefinancesuite.com
+                <a href="mailto:contact@thefinancesuite.com" className="hover:text-white font-medium transition-colors">
+                  contact@thefinancesuite.com
                 </a>
               </div>
             </div>
@@ -45,27 +45,27 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 text-sm text-gray-300">
               <li>
-                <Link href="/services/investment-solutions" className="hover:text-[#c9a24a] transition-colors">
+                <Link href="/service/investment-solutions" className="hover:text-[#c9a24a] transition-colors">
                   Investment Solutions
                 </Link>
               </li>
               <li>
-                <Link href="/services/insurance-solutions" className="hover:text-[#c9a24a] transition-colors">
+                <Link href="/service/insurance-solutions" className="hover:text-[#c9a24a] transition-colors">
                   Insurance Solutions
                 </Link>
               </li>
               <li>
-                <Link href="/services/personal-retail-loans" className="hover:text-[#c9a24a] transition-colors">
+                <Link href="/service/personal-retail-loans" className="hover:text-[#c9a24a] transition-colors">
                   Personal & Retail Loans
                 </Link>
               </li>
               <li>
-                <Link href="/services/business-institutional-loans" className="hover:text-[#c9a24a] transition-colors">
+                <Link href="/service/business-institutional-loans" className="hover:text-[#c9a24a] transition-colors">
                   Business & Institutional Loans
                 </Link>
               </li>
               <li>
-                <Link href="/services/banking-solutions" className="hover:text-[#c9a24a] transition-colors">
+                <Link href="/service/banking-solutions" className="hover:text-[#c9a24a] transition-colors">
                   Banking Solutions
                 </Link>
               </li>

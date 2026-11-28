@@ -4,7 +4,7 @@ import React from "react";
 import { MessageCircle } from "lucide-react";
 
 export default function WhatsAppButton() {
-  const phoneNumber = "919820089688";
+  const phoneNumber = "919354105561";
   const defaultMessage = encodeURIComponent("Hello, I would like to inquire about financial solutions from The Finance Suite.");
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${defaultMessage}`;
 
